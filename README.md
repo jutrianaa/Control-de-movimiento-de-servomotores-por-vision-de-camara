@@ -25,7 +25,6 @@ Esta guía está pensada para quien quiera descargar, entender y operar el proye
 11. [Solución de problemas](#11-solución-de-problemas)
 12. [Seguridad](#12-seguridad)
 13. [Cómo modificar el proyecto](#13-cómo-modificar-el-proyecto)
-14. [Glosario rápido](#14-glosario-rápido)
 
 ---
 
