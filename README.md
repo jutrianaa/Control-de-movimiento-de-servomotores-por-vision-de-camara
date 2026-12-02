@@ -71,7 +71,7 @@ flowchart TD
 |---|---|
 | `VisionCamara.py` | Script de Python: cámara, detección de mano, perfil trapezoidal y envío a Node-RED. |
 | `FlowProyecto.json` | Flow de Node-RED (importable) con la comunicación y el dashboard. |
-| `Prueba_Tornillos.ACD` | Proyecto de Studio 5000 con la lógica ladder y la configuración de los ejes. |
+| `LadderTornillos.ACD` | Proyecto de Studio 5000 con la lógica ladder y la configuración de los ejes. |
 | `README.md` | Esta guía. |
 | `Carpeta Archivos Tornillo` | Modelos 3D del las partes del mecanismo. |
 
@@ -132,7 +132,7 @@ El tornillo sin fin tiene un paso de 20mm/revolucion, y las tuerca son capaces d
 
 ### 5.1 Proyecto y hardware
 
-- **Archivo:** `Prueba_Tornillos.ACD` (controlador `Prueba_Tornillos`, Studio 5000 v32).
+- **Archivo:** `LadderTornillos.ACD` (Studio 5000 v32).
 - **Tarea:** una tarea continua `MainTask` con un único programa, `MainProgram`, y una rutina principal `MainRoutine` en ladder (RLL).
 - **Ejes:** dos ejes de tipo `AXIS_CIP_DRIVE`: **`EjeMaestro`** y **`EjeEsclavo`**, dentro del grupo de movimiento `Ejes`. En el árbol de E/S hay dos módulos de accionamiento CIP Motion llamados `Maestro` y `Esclavo`; comprueba en *Axis Properties → General* que cada eje esté asociado al módulo que le corresponde.
 
