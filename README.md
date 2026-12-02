@@ -75,7 +75,6 @@ flowchart TD
 | `README.md` | Esta guía. |
 | `Carpeta Archivos Tornillo` | Modelos 3D del las partes del mecanismo. |
 
-> **Recomendación:** el `.ACD` es un archivo binario y GitHub no muestra diferencias entre versiones. Para que el repositorio sea más útil, exporta también el proyecto como **`.L5X`** (en Studio 5000: *File → Save As…* y elige el tipo `.L5X`) y súbelo junto al `.ACD`.
 
 ---
 
