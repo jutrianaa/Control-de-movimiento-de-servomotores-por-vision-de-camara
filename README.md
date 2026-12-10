@@ -73,7 +73,7 @@ flowchart TD
 | `FlowProyecto.json` | Flow de Node-RED (importable) con la comunicación y el dashboard. |
 | `LadderTornillos.ACD` | Proyecto de Studio 5000 con la lógica ladder y la configuración de los ejes. |
 | `README.md` | Esta guía. |
-| `Carpeta Archivos Tornillo` | Modelos 3D del las partes del mecanismo. |
+| `Carpeta Archivos Tornillo` | Modelos 3D del las partes del mecanismo. Tambien contiene un modelo 3D de los servomotores utilizados. |
 
 
 ---
